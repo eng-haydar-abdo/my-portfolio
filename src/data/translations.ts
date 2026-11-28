@@ -120,6 +120,7 @@ export const PROJECTS: Project[] = [
       'تحسين سرعة تحميل الصور والتصفح اللانهائي السلس للمنتجات',
       'مسار دفع متعدد الخطوات مع التحقق الدقيق من عناوين الشحن وطرق الدفع'
     ],
+    githubUrl: 'https://github.com/eng-haydar-abdo/Hstore-Application',
     demoType: 'mobile'
   },
   {
