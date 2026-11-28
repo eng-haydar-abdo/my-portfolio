@@ -275,8 +275,8 @@ export const CV_DOWNLOAD_FILES = {
     title: 'Haydar Abdo - Cyber Security CV',
     localPath: '/Haydar_Abdo_Cyber_Security_CV.pdf',
     fileName: 'Haydar_Abdo_Cyber_Security_CV.pdf',
-    driveUrl: 'https://drive.google.com/file/d/1cEyulRjX_7U3zd0jTT2XPk7C5aAl0y2A/view?usp=sharing',
-    directDownloadUrl: 'https://drive.google.com/uc?export=download&id=1cEyulRjX_7U3zd0jTT2XPk7C5aAl0y2A',
+    driveUrl: 'https://drive.google.com/file/d/1lE3a6FG2bV-BOa_LQ906Zlk9av13cBbc/view?usp=sharing',
+    directDownloadUrl: 'https://drive.google.com/uc?export=download&id=1lE3a6FG2bV-BOa_LQ906Zlk9av13cBbc',
   },
   ai: {
     title: 'Haydar Abdo - AI & Machine Learning CV',
@@ -292,7 +292,7 @@ export const GOOGLE_DRIVE_LINKS = {
   cv: {
     general: 'https://drive.google.com/file/d/1or7q9_dXxhREFLW5uWOBNuSxb41-Aqth/view?usp=sharing',
     flutter: 'https://drive.google.com/file/d/15Bn10GsRa5Q-bGtZ-i-q2MVnD9M46lfy/view?usp=sharing',
-    cyber: 'https://drive.google.com/file/d/1cEyulRjX_7U3zd0jTT2XPk7C5aAl0y2A/view?usp=sharing',
+    cyber: 'https://drive.google.com/file/d/1lE3a6FG2bV-BOa_LQ906Zlk9av13cBbc/view?usp=sharing',
     ai: 'https://drive.google.com/file/d/1_jph7G_3N0U7i877PLj0W1q2qjKgYh8g/view?usp=sharing',
     frontend: 'https://drive.google.com/file/d/1Rdjhf4pQcwdz7Hcm-7xtJ2XNTH5juHO_/view?usp=sharing',
   },
@@ -313,7 +313,7 @@ export const GOOGLE_DRIVE_LINKS = {
 export const GOOGLE_DRIVE_CV_DOWNLOAD_LINKS = {
   general: 'https://drive.google.com/uc?export=download&id=1or7q9_dXxhREFLW5uWOBNuSxb41-Aqth',
   flutter: 'https://drive.google.com/uc?export=download&id=15Bn10GsRa5Q-bGtZ-i-q2MVnD9M46lfy',
-  cyber: 'https://drive.google.com/uc?export=download&id=1cEyulRjX_7U3zd0jTT2XPk7C5aAl0y2A',
+  cyber: 'https://drive.google.com/uc?export=download&id=1lE3a6FG2bV-BOa_LQ906Zlk9av13cBbc',
   ai: 'https://drive.google.com/uc?export=download&id=1_jph7G_3N0U7i877PLj0W1q2qjKgYh8g',
   frontend: 'https://drive.google.com/uc?export=download&id=1Rdjhf4pQcwdz7Hcm-7xtJ2XNTH5juHO_',
 };
