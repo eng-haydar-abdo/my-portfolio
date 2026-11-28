@@ -282,8 +282,8 @@ export const CV_DOWNLOAD_FILES = {
     title: 'Haydar Abdo - AI & Machine Learning CV',
     localPath: '/Haydar_Abdo_AI_CV.pdf',
     fileName: 'Haydar_Abdo_AI_CV.pdf',
-    driveUrl: 'https://drive.google.com/file/d/1_jph7G_3N0U7i877PLj0W1q2qjKgYh8g/view?usp=sharing',
-    directDownloadUrl: 'https://drive.google.com/uc?export=download&id=1_jph7G_3N0U7i877PLj0W1q2qjKgYh8g',
+    driveUrl: 'https://drive.google.com/file/d/16_DZXD3NI64J7IAd5lPf2hI5dT6ky6qr/view?usp=sharing',
+    directDownloadUrl: 'https://drive.google.com/uc?export=download&id=16_DZXD3NI64J7IAd5lPf2hI5dT6ky6qr',
   },
 };
 
@@ -293,7 +293,7 @@ export const GOOGLE_DRIVE_LINKS = {
     general: 'https://drive.google.com/file/d/1or7q9_dXxhREFLW5uWOBNuSxb41-Aqth/view?usp=sharing',
     flutter: 'https://drive.google.com/file/d/15Bn10GsRa5Q-bGtZ-i-q2MVnD9M46lfy/view?usp=sharing',
     cyber: 'https://drive.google.com/file/d/1lE3a6FG2bV-BOa_LQ906Zlk9av13cBbc/view?usp=sharing',
-    ai: 'https://drive.google.com/file/d/1_jph7G_3N0U7i877PLj0W1q2qjKgYh8g/view?usp=sharing',
+    ai: 'https://drive.google.com/file/d/16_DZXD3NI64J7IAd5lPf2hI5dT6ky6qr/view?usp=sharing',
     frontend: 'https://drive.google.com/file/d/1bew1hrCN7xmglH4vR7ObA9hsbpPkALrm/view?usp=sharing',
   },
   certificates: {
@@ -314,7 +314,7 @@ export const GOOGLE_DRIVE_CV_DOWNLOAD_LINKS = {
   general: 'https://drive.google.com/uc?export=download&id=1or7q9_dXxhREFLW5uWOBNuSxb41-Aqth',
   flutter: 'https://drive.google.com/uc?export=download&id=15Bn10GsRa5Q-bGtZ-i-q2MVnD9M46lfy',
   cyber: 'https://drive.google.com/uc?export=download&id=1lE3a6FG2bV-BOa_LQ906Zlk9av13cBbc',
-  ai: 'https://drive.google.com/uc?export=download&id=1_jph7G_3N0U7i877PLj0W1q2qjKgYh8g',
+  ai: 'https://drive.google.com/uc?export=download&id=16_DZXD3NI64J7IAd5lPf2hI5dT6ky6qr',
   frontend: 'https://drive.google.com/uc?export=download&id=1bew1hrCN7xmglH4vR7ObA9hsbpPkALrm',
 };
 
