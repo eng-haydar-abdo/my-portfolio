@@ -291,7 +291,7 @@ export const CV_DOWNLOAD_FILES = {
 export const GOOGLE_DRIVE_LINKS = {
   cv: {
     general: 'https://drive.google.com/file/d/1or7q9_dXxhREFLW5uWOBNuSxb41-Aqth/view?usp=sharing',
-    flutter: 'https://drive.google.com/file/d/1K_zriUb5nSuTANdK0d21IwmWM5Vp9vSW/view?usp=sharing',
+    flutter: 'https://drive.google.com/file/d/15Bn10GsRa5Q-bGtZ-i-q2MVnD9M46lfy/view?usp=sharing',
     cyber: 'https://drive.google.com/file/d/1cEyulRjX_7U3zd0jTT2XPk7C5aAl0y2A/view?usp=sharing',
     ai: 'https://drive.google.com/file/d/1_jph7G_3N0U7i877PLj0W1q2qjKgYh8g/view?usp=sharing',
     frontend: 'https://drive.google.com/file/d/1Rdjhf4pQcwdz7Hcm-7xtJ2XNTH5juHO_/view?usp=sharing',
@@ -312,7 +312,7 @@ export const GOOGLE_DRIVE_LINKS = {
 
 export const GOOGLE_DRIVE_CV_DOWNLOAD_LINKS = {
   general: 'https://drive.google.com/uc?export=download&id=1or7q9_dXxhREFLW5uWOBNuSxb41-Aqth',
-  flutter: 'https://drive.google.com/uc?export=download&id=1K_zriUb5nSuTANdK0d21IwmWM5Vp9vSW',
+  flutter: 'https://drive.google.com/uc?export=download&id=15Bn10GsRa5Q-bGtZ-i-q2MVnD9M46lfy',
   cyber: 'https://drive.google.com/uc?export=download&id=1cEyulRjX_7U3zd0jTT2XPk7C5aAl0y2A',
   ai: 'https://drive.google.com/uc?export=download&id=1_jph7G_3N0U7i877PLj0W1q2qjKgYh8g',
   frontend: 'https://drive.google.com/uc?export=download&id=1Rdjhf4pQcwdz7Hcm-7xtJ2XNTH5juHO_',
