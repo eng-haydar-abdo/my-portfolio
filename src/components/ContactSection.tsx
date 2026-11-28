@@ -385,7 +385,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ lang }) => {
                           value={formData.name}
                           onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                           placeholder={isRtl ? 'مثال: أحمد العلي' : 'e.g. Alex Morgan'}
-                          className="w-full rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs text-slate-900 focus:border-emerald-500 focus:bg-white focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white disabled:opacity-60 transition-colors"
+                          className="w-full rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs text-slate-900 focus:border-emerald-500 focus:bg-white focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white dark:focus:bg-slate-800 disabled:opacity-60 transition-colors"
                         />
                       </div>
 
@@ -401,7 +401,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ lang }) => {
                           value={formData.email}
                           onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                           placeholder="alex@company.com"
-                          className="w-full rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs text-slate-900 focus:border-emerald-500 focus:bg-white focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white disabled:opacity-60 transition-colors"
+                          className="w-full rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs text-slate-900 focus:border-emerald-500 focus:bg-white focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white dark:focus:bg-slate-800 disabled:opacity-60 transition-colors"
                         />
                       </div>
                     </div>
@@ -415,7 +415,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ lang }) => {
                         disabled={isSubmitting}
                         value={formData.subject}
                         onChange={(e) => setFormData({ ...formData, subject: e.target.value as keyof typeof t.formSubjectOptions })}
-                        className="w-full rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs text-slate-900 focus:border-emerald-500 focus:bg-white focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white disabled:opacity-60 transition-colors cursor-pointer"
+                        className="w-full rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs text-slate-900 focus:border-emerald-500 focus:bg-white focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white dark:focus:bg-slate-800 disabled:opacity-60 transition-colors cursor-pointer"
                       >
                         <option value="flutter">{t.formSubjectOptions.flutter}</option>
                         <option value="cyber">{t.formSubjectOptions.cyber}</option>
@@ -437,7 +437,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ lang }) => {
                         value={formData.message}
                         onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                         placeholder={t.formMessagePlaceholder}
-                        className="w-full rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs text-slate-900 focus:border-emerald-500 focus:bg-white focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white disabled:opacity-60 transition-colors resize-y"
+                        className="w-full rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs text-slate-900 focus:border-emerald-500 focus:bg-white focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white dark:focus:bg-slate-800 disabled:opacity-60 transition-colors resize-y"
                       />
                     </div>
 
