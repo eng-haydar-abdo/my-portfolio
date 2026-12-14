@@ -269,8 +269,8 @@ export const CV_DOWNLOAD_FILES = {
     title: 'Haydar Abdo - Flutter CV',
     localPath: '/Haydar_Abdo_Flutter_CV.pdf',
     fileName: 'Haydar_Abdo_Flutter_CV.pdf',
-    driveUrl: 'https://drive.google.com/file/d/1K_zriUb5nSuTANdK0d21IwmWM5Vp9vSW/view?usp=sharing',
-    directDownloadUrl: 'https://drive.google.com/uc?export=download&id=1K_zriUb5nSuTANdK0d21IwmWM5Vp9vSW',
+    driveUrl: 'https://drive.google.com/file/d/1xh6w0o3tdR6Oq0h6_GbtUKxzXE4eXtc0/view?usp=sharing',
+    directDownloadUrl: 'https://drive.google.com/uc?export=download&id=1xh6w0o3tdR6Oq0h6_GbtUKxzXE4eXtc0',
   },
   cyber: {
     title: 'Haydar Abdo - Cyber Security CV',
@@ -292,7 +292,7 @@ export const CV_DOWNLOAD_FILES = {
 export const GOOGLE_DRIVE_LINKS = {
   cv: {
     general: 'https://drive.google.com/file/d/1or7q9_dXxhREFLW5uWOBNuSxb41-Aqth/view?usp=sharing',
-    flutter: 'https://drive.google.com/file/d/15Bn10GsRa5Q-bGtZ-i-q2MVnD9M46lfy/view?usp=sharing',
+    flutter: 'https://drive.google.com/file/d/1xh6w0o3tdR6Oq0h6_GbtUKxzXE4eXtc0/view?usp=sharing',
     cyber: 'https://drive.google.com/file/d/1lE3a6FG2bV-BOa_LQ906Zlk9av13cBbc/view?usp=sharing',
     ai: 'https://drive.google.com/file/d/16_DZXD3NI64J7IAd5lPf2hI5dT6ky6qr/view?usp=sharing',
     frontend: 'https://drive.google.com/file/d/1bew1hrCN7xmglH4vR7ObA9hsbpPkALrm/view?usp=sharing',
@@ -313,7 +313,7 @@ export const GOOGLE_DRIVE_LINKS = {
 
 export const GOOGLE_DRIVE_CV_DOWNLOAD_LINKS = {
   general: 'https://drive.google.com/uc?export=download&id=1or7q9_dXxhREFLW5uWOBNuSxb41-Aqth',
-  flutter: 'https://drive.google.com/uc?export=download&id=15Bn10GsRa5Q-bGtZ-i-q2MVnD9M46lfy',
+  flutter: 'https://drive.google.com/uc?export=download&id=1xh6w0o3tdR6Oq0h6_GbtUKxzXE4eXtc0',
   cyber: 'https://drive.google.com/uc?export=download&id=1lE3a6FG2bV-BOa_LQ906Zlk9av13cBbc',
   ai: 'https://drive.google.com/uc?export=download&id=16_DZXD3NI64J7IAd5lPf2hI5dT6ky6qr',
   frontend: 'https://drive.google.com/uc?export=download&id=1bew1hrCN7xmglH4vR7ObA9hsbpPkALrm',
