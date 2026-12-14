@@ -291,7 +291,7 @@ export const CV_DOWNLOAD_FILES = {
 // Centralized Google Drive Links for CVs and Certificates
 export const GOOGLE_DRIVE_LINKS = {
   cv: {
-    general: 'https://drive.google.com/file/d/1or7q9_dXxhREFLW5uWOBNuSxb41-Aqth/view?usp=sharing',
+    general: 'https://drive.google.com/file/d/1LeuZjaQD3xOcBCmG5l_II9pwml_RIixs/view?usp=sharing',
     flutter: 'https://drive.google.com/file/d/1xh6w0o3tdR6Oq0h6_GbtUKxzXE4eXtc0/view?usp=sharing',
     cyber: 'https://drive.google.com/file/d/1HP3-dcvUTv-lNuVZc3jMOmrG2o3DeXyi/view?usp=sharing',
     ai: 'https://drive.google.com/file/d/16_DZXD3NI64J7IAd5lPf2hI5dT6ky6qr/view?usp=sharing',
@@ -312,7 +312,7 @@ export const GOOGLE_DRIVE_LINKS = {
 };
 
 export const GOOGLE_DRIVE_CV_DOWNLOAD_LINKS = {
-  general: 'https://drive.google.com/uc?export=download&id=1or7q9_dXxhREFLW5uWOBNuSxb41-Aqth',
+  general: 'https://drive.google.com/uc?export=download&id=1LeuZjaQD3xOcBCmG5l_II9pwml_RIixs',
   flutter: 'https://drive.google.com/uc?export=download&id=1xh6w0o3tdR6Oq0h6_GbtUKxzXE4eXtc0',
   cyber: 'https://drive.google.com/uc?export=download&id=1HP3-dcvUTv-lNuVZc3jMOmrG2o3DeXyi',
   ai: 'https://drive.google.com/uc?export=download&id=16_DZXD3NI64J7IAd5lPf2hI5dT6ky6qr',
