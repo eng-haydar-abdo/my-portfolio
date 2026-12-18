@@ -295,7 +295,7 @@ export const GOOGLE_DRIVE_LINKS = {
     flutter: 'https://drive.google.com/file/d/1xh6w0o3tdR6Oq0h6_GbtUKxzXE4eXtc0/view?usp=sharing',
     cyber: 'https://drive.google.com/file/d/1HP3-dcvUTv-lNuVZc3jMOmrG2o3DeXyi/view?usp=sharing',
     ai: 'https://drive.google.com/file/d/16_DZXD3NI64J7IAd5lPf2hI5dT6ky6qr/view?usp=sharing',
-    frontend: 'https://drive.google.com/file/d/1QTL7lRlSyCXBqVfdaDPa1H7FebkAbKI_/view?usp=sharing',
+    frontend: 'https://drive.google.com/file/d/1hHNsAGLSWbxJbeJRw1kqEuJULMFmPVJY/view?usp=sharing',
   },
   certificates: {
     cyber: 'https://drive.google.com/file/d/1NXVZnHcbEftbYe9zo1FJRsFznsBw_xy2/view?usp=sharing',
@@ -316,7 +316,7 @@ export const GOOGLE_DRIVE_CV_DOWNLOAD_LINKS = {
   flutter: 'https://drive.google.com/uc?export=download&id=1xh6w0o3tdR6Oq0h6_GbtUKxzXE4eXtc0',
   cyber: 'https://drive.google.com/uc?export=download&id=1HP3-dcvUTv-lNuVZc3jMOmrG2o3DeXyi',
   ai: 'https://drive.google.com/uc?export=download&id=16_DZXD3NI64J7IAd5lPf2hI5dT6ky6qr',
-  frontend: 'https://drive.google.com/uc?export=download&id=1QTL7lRlSyCXBqVfdaDPa1H7FebkAbKI_',
+  frontend: 'https://drive.google.com/uc?export=download&id=1hHNsAGLSWbxJbeJRw1kqEuJULMFmPVJY',
 };
 
 export const CERTIFICATES: Certificate[] = [
